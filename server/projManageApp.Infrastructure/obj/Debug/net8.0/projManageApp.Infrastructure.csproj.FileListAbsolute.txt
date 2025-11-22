@@ -1,0 +1,17 @@
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.csproj.AssemblyReference.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.AssemblyInfoInputs.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.AssemblyInfo.cs
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Infrastructure.deps.json
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Infrastructure.runtimeconfig.json
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Infrastructure.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Infrastructure.pdb
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Core.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\bin\Debug\net8.0\projManageApp.Core.pdb
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projMana.58726197.Up2Date
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\refint\projManageApp.Infrastructure.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.pdb
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\projManageApp.Infrastructure.genruntimeconfig.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Infrastructure\obj\Debug\net8.0\ref\projManageApp.Infrastructure.dll

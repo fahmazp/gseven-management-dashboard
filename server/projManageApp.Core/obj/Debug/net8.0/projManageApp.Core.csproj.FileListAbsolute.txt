@@ -1,0 +1,11 @@
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\bin\Debug\net8.0\projManageApp.Core.deps.json
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\bin\Debug\net8.0\projManageApp.Core.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\bin\Debug\net8.0\projManageApp.Core.pdb
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.AssemblyInfoInputs.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.AssemblyInfo.cs
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.csproj.CoreCompileInputs.cache
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\refint\projManageApp.Core.dll
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\projManageApp.Core.pdb
+D:\gseven new\gsevenproj\Project And Attendence Management App\server\projManageApp.Core\obj\Debug\net8.0\ref\projManageApp.Core.dll
